@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+body {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  background-color: #e5e5e5;
+}
+main {
+  max-width: 1024px;
+  margin: 0 auto 40px auto;
+  padding: 20px;
+  background-color: white;
+}
+header {
+  max-width: 1024px;
+  margin: 40px auto 0 auto;
+  padding: 20px;
+  background-color: white;
+}
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header img {
+  width: 50px;
+  height: 50px;
+}
+h1 {
+  font-size: 40px;
+  font-weight: Bold;
+  text-align: center;
+  margin-right: 20px;
+}
+article {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #f2f2f2;
+  display: flex;
+}
+.programme-part-1 {
+  display: flex;
+  margin-right: 20px;
+}
+.time {
+  font-weight: bold;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+}
+h2 {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 18px;
+}
+.type {
+  margin-top: 20px;
+}
+.duration {
+  font-weight: bold;
+}
+.programme-part-2 > div {
+  margin-top: 20px;
+  display: flex;
+}
+.direct {
+  color: red;
+  font-weight: bold;
+  padding-left: 20px;
+}
